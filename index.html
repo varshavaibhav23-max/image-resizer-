@@ -296,4 +296,400 @@
       <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm">
         <div class="text-2xl mb-2">⚡</div>
         <h3 class="font-bold text-slate-900 mb-1">Instant Form Optimization</h3>
-        <p class="text-sm text-slate-6
+        <p class="text-sm text-slate-600">Quickly meet strict file size requirements (20KB, 50KB, or 100KB) and exact pixel dimensions for online job applications, exams, and official portals.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm">
+        <div class="text-2xl mb-2">📱</div>
+        <h3 class="font-bold text-slate-900 mb-1">Works on Any Device</h3>
+        <p class="text-sm text-slate-600">No software installation or account registration required. Use PhotoResizer Pro directly on mobile phones, tablets, or desktop computers for free.</p>
+      </div>
+    </section>
+
+    <!-- AdSense Valuable Content Section 2: How-To Guide -->
+    <section id="guide" class="mt-10 bg-white rounded-2xl p-6 md:p-8 border border-slate-200/80 shadow-sm">
+      <h2 class="text-xl font-extrabold text-slate-900 mb-4">How to Use PhotoResizer Pro</h2>
+      <div class="space-y-4 text-sm text-slate-600 leading-relaxed">
+        <p><strong class="text-slate-800">1. Choose a Tool:</strong> Select any of the 8 tools from the top bar—whether you want to resize dimensions, compress to a target KB, create a passport photo print sheet, crop for social media, or merge photos into a PDF.</p>
+        <p><strong class="text-slate-800">2. Upload Your Image:</strong> Click the upload box to select a JPG, PNG, or WebP photo from your device. You only need to upload once to switch between image editing tabs.</p>
+        <p><strong class="text-slate-800">3. Adjust Settings & Apply:</strong> Enter your preferred width/height, target file size in KB, aspect ratio, or passport layout and click the action button.</p>
+        <p><strong class="text-slate-800">4. Preview & Download:</strong> Review the live output preview along with the new file size and dimensions, then click the green Download button to save it immediately.</p>
+      </div>
+    </section>
+
+    <!-- AdSense Valuable Content Section 3: FAQ -->
+    <section id="faq" class="mt-8 bg-white rounded-2xl p-6 md:p-8 border border-slate-200/80 shadow-sm">
+      <h2 class="text-xl font-extrabold text-slate-900 mb-4">Frequently Asked Questions (FAQ)</h2>
+      <div class="divide-y divide-slate-200 text-sm">
+        <details class="py-3 group" open>
+          <summary class="font-bold text-slate-800 cursor-pointer">Are my photos uploaded or stored on a server?</summary>
+          <p class="text-slate-600 mt-2">No. Every operation happens directly on your device using client-side JavaScript. Your images never leave your browser.</p>
+        </details>
+        <details class="py-3">
+          <summary class="font-bold text-slate-800 cursor-pointer">How can I compress a photo to under 20KB or 50KB?</summary>
+          <p class="text-slate-600 mt-2">Open the "Compress (KB)" tab, upload your photo, click the 20 KB or 50 KB preset (or enter any custom value), and click "Compress Now". The tool automatically adjusts JPEG quality until the file meets your target size.</p>
+        </details>
+        <details class="py-3">
+          <summary class="font-bold text-slate-800 cursor-pointer">Can I print the passport size photo sheet on A4 paper?</summary>
+          <p class="text-slate-600 mt-2">Yes. In the "Passport Photo" tab, select 6, 8, or 12 photos and download the sheet. Each photo is formatted at standard 3.5 × 4.5 cm proportions (300 DPI) for clear printing.</p>
+        </details>
+        <details class="py-3">
+          <summary class="font-bold text-slate-800 cursor-pointer">Is there any limit on how many images I can convert to PDF?</summary>
+          <p class="text-slate-600 mt-2">There is no fixed server limit because processing happens locally. You can select multiple images at once and export them as a single clean A4 PDF file.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Footer with Required Legal Pages -->
+    <footer class="mt-10 pt-6 border-t border-slate-200 text-center text-xs text-slate-500 pb-6">
+      <div class="flex flex-wrap justify-center gap-4 mb-3 font-medium">
+        <button onclick="openModal('about')" class="hover:text-indigo-700 underline-offset-2 hover:underline">About Us</button>
+        <button onclick="openModal('privacy')" class="hover:text-indigo-700 underline-offset-2 hover:underline">Privacy Policy</button>
+        <button onclick="openModal('terms')" class="hover:text-indigo-700 underline-offset-2 hover:underline">Terms & Conditions</button>
+        <button onclick="openModal('contact')" class="hover:text-indigo-700 underline-offset-2 hover:underline">Contact Us</button>
+      </div>
+      <p>© 2026 PhotoResizer Pro. All rights reserved. Built for fast, private, client-side image editing.</p>
+    </footer>
+  </main>
+
+  <!-- Legal / Info Modal -->
+  <div id="infoModal" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm hidden items-center justify-center p-4 z-50">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-xl relative max-h-[85vh] overflow-y-auto">
+      <button onclick="closeModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-700 font-bold text-lg">✕</button>
+      <h3 id="modalTitle" class="text-lg font-extrabold text-slate-900 mb-3"></h3>
+      <div id="modalBody" class="text-sm text-slate-600 space-y-3 leading-relaxed"></div>
+    </div>
+  </div>
+
+  <script>
+    // Modal Content (AdSense Required Pages)
+    const modalContent = {
+      about: {
+        title: 'About PhotoResizer Pro',
+        body: '<p>PhotoResizer Pro is a free, browser-based utility suite designed to make everyday image editing simple, fast, and private. From resizing photos for online forms to generating printable passport sheets and PDF documents, every feature works instantly without requiring registration or software downloads.</p>'
+      },
+      privacy: {
+        title: 'Privacy Policy',
+        body: '<p><strong>1. Local Processing:</strong> All images selected on PhotoResizer Pro are processed entirely within your web browser. We do not upload, store, or share your files on any server.</p><p><strong>2. Cookies & Advertising:</strong> We may use third-party advertising services such as Google AdSense to keep this tool free. These services may use cookies to serve ads based on your prior visits to this or other websites. You can manage or opt out of personalized advertising through your Google Ad Settings.</p><p><strong>3. Changes:</strong> This policy may be updated periodically to reflect new features or compliance requirements.</p>'
+      },
+      terms: {
+        title: 'Terms & Conditions',
+        body: '<p>By using PhotoResizer Pro, you agree to use the tools only for lawful purposes and only with images you own or have permission to edit. While we strive for accuracy, the service is provided "as is" without warranties of any kind. Always verify final dimensions and file sizes before submitting documents to official portals.</p>'
+      },
+      contact: {
+        title: 'Contact Us',
+        body: '<p>Have feedback, feature requests, or questions about PhotoResizer Pro? We would love to hear from you.</p><p><strong>Email:</strong> support@example.com (Apna real email yahan replace karein)</p><p>We typically respond within 1–2 business days.</p>'
+      }
+    };
+
+    function openModal(key) {
+      document.getElementById('modalTitle').textContent = modalContent[key].title;
+      document.getElementById('modalBody').innerHTML = modalContent[key].body;
+      const m = document.getElementById('infoModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+    function closeModal() {
+      const m = document.getElementById('infoModal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+    document.getElementById('infoModal').addEventListener('click', (e) => {
+      if (e.target.id === 'infoModal') closeModal();
+    });
+
+    // Core Tool Logic
+    let currentImg = null;
+    let origW = 0, origH = 0;
+    let outputDataURL = '';
+    let outputExt = 'jpg';
+    let pdfFiles = [];
+
+    const canvas = document.getElementById('canvas');
+    const ctx = canvas.getContext('2d');
+
+    document.querySelectorAll('.tool-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tool-tab').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const tab = btn.dataset.tab;
+        document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+        document.getElementById('panel-' + tab).classList.remove('hidden');
+
+        const isPDF = tab === 'pdf';
+        document.getElementById('singleUploadBox').classList.toggle('hidden', isPDF);
+        document.getElementById('outputSection').classList.toggle('hidden', isPDF || !currentImg);
+      });
+    });
+
+    document.getElementById('imageInput').addEventListener('change', (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const img = new Image();
+        img.onload = () => {
+          currentImg = img;
+          origW = img.width;
+          origH = img.height;
+          document.getElementById('resizeW').value = origW;
+          document.getElementById('resizeH').value = origH;
+          document.getElementById('origInfo').textContent =
+            `Selected: ${file.name} (${origW}×${origH} px • ${(file.size / 1024).toFixed(1)} KB)`;
+          drawToCanvas(img, origW, origH);
+          updateOutput('image/jpeg', 0.9, 'jpg');
+          document.getElementById('outputSection').classList.remove('hidden');
+        };
+        img.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    });
+
+    document.getElementById('resizeW').addEventListener('input', () => {
+      if (document.getElementById('lockRatio').checked && origW) {
+        const w = parseInt(document.getElementById('resizeW').value) || 0;
+        document.getElementById('resizeH').value = Math.round(w * (origH / origW));
+      }
+    });
+    document.getElementById('resizeH').addEventListener('input', () => {
+      if (document.getElementById('lockRatio').checked && origH) {
+        const h = parseInt(document.getElementById('resizeH').value) || 0;
+        document.getElementById('resizeW').value = Math.round(h * (origW / origH));
+      }
+    });
+
+    function drawToCanvas(img, w, h) {
+      canvas.width = w;
+      canvas.height = h;
+      ctx.clearRect(0, 0, w, h);
+      ctx.drawImage(img, 0, 0, w, h);
+    }
+
+    function getDataURLSizeKB(dataURL) {
+      const head = 'data:image/jpeg;base64,';
+      return Math.round(((dataURL.length - head.length) * 3) / 4 / 1024);
+    }
+
+    function updateOutput(mime = 'image/jpeg', quality = 0.9, ext = 'jpg') {
+      outputDataURL = canvas.toDataURL(mime, quality);
+      outputExt = ext;
+      const kb = getDataURLSizeKB(outputDataURL);
+      document.getElementById('newInfo').textContent =
+        `Output: ${canvas.width}×${canvas.height} px • ~${kb} KB (${ext.toUpperCase()})`;
+    }
+
+    function ensureImg() {
+      if (!currentImg) { alert('Please upload an image first!'); return false; }
+      return true;
+    }
+
+    function applyResize() {
+      if (!ensureImg()) return;
+      const w = parseInt(document.getElementById('resizeW').value) || origW;
+      const h = parseInt(document.getElementById('resizeH').value) || origH;
+      drawToCanvas(currentImg, w, h);
+      updateOutput('image/jpeg', 0.92, 'jpg');
+    }
+
+    function setKB(val) { document.getElementById('targetKB').value = val; }
+    function applyCompress() {
+      if (!ensureImg()) return;
+      const target = parseInt(document.getElementById('targetKB').value) || 50;
+      drawToCanvas(currentImg, origW, origH);
+      let q = 0.92;
+      let url = canvas.toDataURL('image/jpeg', q);
+      while (getDataURLSizeKB(url) > target && q > 0.1) {
+        q -= 0.05;
+        url = canvas.toDataURL('image/jpeg', q);
+      }
+      outputDataURL = url;
+      outputExt = 'jpg';
+      document.getElementById('newInfo').textContent =
+        `Compressed: ${canvas.width}×${canvas.height} px • ~${getDataURLSizeKB(url)} KB (Quality: ${Math.round(q*100)}%)`;
+    }
+
+    function applyPassport() {
+      if (!ensureImg()) return;
+      const count = parseInt(document.getElementById('passportCount').value);
+      const border = document.getElementById('passportBorder').value;
+      const pw = 413, ph = 531;
+
+      if (count === 1) {
+        canvas.width = pw; canvas.height = ph;
+        ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, pw, ph);
+        ctx.drawImage(currentImg, 0, 0, pw, ph);
+        ctx.strokeStyle = border; ctx.lineWidth = 4; ctx.strokeRect(0, 0, pw, ph);
+      } else {
+        const cols = 4;
+        const rows = Math.ceil(count / cols);
+        const gap = 30;
+        canvas.width = cols * pw + (cols + 1) * gap;
+        canvas.height = rows * ph + (rows + 1) * gap;
+        ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+        let drawn = 0;
+        for (let r = 0; r < rows; r++) {
+          for (let c = 0; c < cols; c++) {
+            if (drawn >= count) break;
+            const x = gap + c * (pw + gap);
+            const y = gap + r * (ph + gap);
+            ctx.drawImage(currentImg, x, y, pw, ph);
+            ctx.strokeStyle = border; ctx.lineWidth = 3; ctx.strokeRect(x, y, pw, ph);
+            drawn++;
+          }
+        }
+      }
+      updateOutput('image/jpeg', 0.95, 'jpg');
+    }
+
+    function applyCrop(rx, ry) {
+      if (!ensureImg()) return;
+      const targetRatio = rx / ry;
+      const imgRatio = origW / origH;
+      let sw, sh, sx, sy;
+      if (imgRatio > targetRatio) {
+        sh = origH; sw = origH * targetRatio;
+        sx = (origW - sw) / 2; sy = 0;
+      } else {
+        sw = origW; sh = origW / targetRatio;
+        sx = 0; sy = (origH - sh) / 2;
+      }
+      canvas.width = Math.round(sw);
+      canvas.height = Math.round(sh);
+      ctx.drawImage(currentImg, sx, sy, sw, sh, 0, 0, canvas.width, canvas.height);
+      updateOutput('image/jpeg', 0.92, 'jpg');
+    }
+
+    function applyConvert() {
+      if (!ensureImg()) return;
+      const mime = document.getElementById('convertFormat').value;
+      const q = (parseInt(document.getElementById('convertQuality').value) || 90) / 100;
+      const ext = mime === 'image/png' ? 'png' : mime === 'image/webp' ? 'webp' : 'jpg';
+      drawToCanvas(currentImg, origW, origH);
+      updateOutput(mime, q, ext);
+    }
+
+    function applySignature() {
+      if (!ensureImg()) return;
+      const w = parseInt(document.getElementById('sigW').value) || 140;
+      const h = parseInt(document.getElementById('sigH').value) || 60;
+      drawToCanvas(currentImg, w, h);
+      if (document.getElementById('sigBW').checked) {
+        const imgData = ctx.getImageData(0, 0, w, h);
+        const d = imgData.data;
+        for (let i = 0; i < d.length; i += 4) {
+          const avg = (d[i] + d[i+1] + d[i+2]) / 3;
+          const v = avg > 150 ? 255 : avg < 100 ? 0 : avg;
+          d[i] = d[i+1] = d[i+2] = v;
+        }
+        ctx.putImageData(imgData, 0, 0);
+      }
+      updateOutput('image/jpeg', 0.8, 'jpg');
+    }
+
+    function applyRotate(deg) {
+      if (!ensureImg()) return;
+      const w = canvas.width, h = canvas.height;
+      const temp = document.createElement('canvas');
+      temp.width = w; temp.height = h;
+      temp.getContext('2d').drawImage(canvas, 0, 0);
+      canvas.width = h; canvas.height = w;
+      ctx.save();
+      ctx.translate(canvas.width / 2, canvas.height / 2);
+      ctx.rotate(deg * Math.PI / 180);
+      ctx.drawImage(temp, -w / 2, -h / 2);
+      ctx.restore();
+      updateOutput('image/jpeg', 0.92, 'jpg');
+    }
+
+    function applyFlip(dir) {
+      if (!ensureImg()) return;
+      const w = canvas.width, h = canvas.height;
+      const temp = document.createElement('canvas');
+      temp.width = w; temp.height = h;
+      temp.getContext('2d').drawImage(canvas, 0, 0);
+      ctx.save();
+      ctx.clearRect(0, 0, w, h);
+      if (dir === 'h') { ctx.translate(w, 0); ctx.scale(-1, 1); }
+      else { ctx.translate(0, h); ctx.scale(1, -1); }
+      ctx.drawImage(temp, 0, 0);
+      ctx.restore();
+      updateOutput('image/jpeg', 0.92, 'jpg');
+    }
+
+    function applyWatermark() {
+      if (!ensureImg()) return;
+      const text = document.getElementById('wmText').value.trim();
+      if (!text) { alert('Please enter watermark text!'); return; }
+      const fontSize = Math.max(18, Math.round(canvas.width / 18));
+      ctx.font = `bold ${fontSize}px sans-serif`;
+      ctx.fillStyle = 'rgba(255, 255, 255, 0.75)';
+      ctx.strokeStyle = 'rgba(0, 0, 0, 0.5)';
+      ctx.lineWidth = 2;
+      ctx.textAlign = 'right';
+      ctx.strokeText(text, canvas.width - 20, canvas.height - 20);
+      ctx.fillText(text, canvas.width - 20, canvas.height - 20);
+      updateOutput('image/jpeg', 0.92, 'jpg');
+    }
+
+    function downloadResult() {
+      if (!outputDataURL) return;
+      const a = document.createElement('a');
+      a.href = outputDataURL;
+      a.download = `photoresizer-pro.${outputExt}`;
+      a.click();
+    }
+
+    document.getElementById('pdfInput').addEventListener('change', (e) => {
+      pdfFiles = Array.from(e.target.files);
+      const preview = document.getElementById('pdfPreviewList');
+      preview.innerHTML = '';
+      pdfFiles.forEach((f, idx) => {
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          const div = document.createElement('div');
+          div.className = 'border border-slate-200 rounded-xl p-1 bg-slate-50 text-center';
+          div.innerHTML = `<img src="${ev.target.result}" class="w-full h-20 object-cover rounded-lg mb-1"><span class="text-[10px] font-semibold text-slate-500">Page ${idx+1}</span>`;
+          preview.appendChild(div);
+        };
+        reader.readAsDataURL(f);
+      });
+    });
+
+    async function generatePDF() {
+      if (!pdfFiles.length) { alert('Please select at least 1 image!'); return; }
+      const { jsPDF } = window.jspdf;
+      const orient = document.getElementById('pdfOrient').value;
+      const margin = parseInt(document.getElementById('pdfMargin').value) || 10;
+      const doc = new jsPDF({ orientation: orient, unit: 'mm', format: 'a4' });
+
+      const pageW = doc.internal.pageSize.getWidth();
+      const pageH = doc.internal.pageSize.getHeight();
+
+      for (let i = 0; i < pdfFiles.length; i++) {
+        if (i > 0) doc.addPage();
+        const dataUrl = await new Promise(res => {
+          const r = new FileReader();
+          r.onload = e => res(e.target.result);
+          r.readAsDataURL(pdfFiles[i]);
+        });
+        const img = await new Promise(res => {
+          const im = new Image();
+          im.onload = () => res(im);
+          im.src = dataUrl;
+        });
+
+        const maxW = pageW - margin * 2;
+        const maxH = pageH - margin * 2;
+        const ratio = Math.min(maxW / img.width, maxH / img.height);
+        const w = img.width * ratio;
+        const h = img.height * ratio;
+        const x = (pageW - w) / 2;
+        const y = (pageH - h) / 2;
+
+        doc.addImage(dataUrl, 'JPEG', x, y, w, h);
+      }
+      doc.save('photoresizer-pro.pdf');
+    }
+  </script>
+</body>
+</html>
